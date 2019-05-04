@@ -27,7 +27,6 @@ out skel qt;
 ```
 [out:json][timeout:25];
 (
-  // query part for: “waterway=*”
   node["natural"="water"](49.980000,14.250000,50.150000,14.600000);
   way["natural"="water"](49.980000,14.250000,50.150000,14.600000);
   relation["natural"="water"](49.980000,14.250000,50.150000,14.600000);
