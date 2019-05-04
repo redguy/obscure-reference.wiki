@@ -6,7 +6,6 @@
 
 ```
 [out:json][timeout:25];
-// gather results
 (
   node["leisure"="park"](49.980000,14.250000,50.150000,14.600000);
   node["leisure"="garden"](49.980000,14.250000,50.150000,14.600000);
@@ -27,7 +26,6 @@ out skel qt;
 
 ```
 [out:json][timeout:25];
-// gather results
 (
   // query part for: “waterway=*”
   node["natural"="water"](49.980000,14.250000,50.150000,14.600000);
