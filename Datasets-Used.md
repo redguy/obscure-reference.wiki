@@ -1,7 +1,7 @@
 ## Parks & Gardens
 
-Source: [https://overpass-turbo.eu](OSM Overpass)
-
+Source: [OSM Overpass](https://overpass-turbo.eu)
+Format: `GeoJSON` and others
 ```
 /*
 This query looks for nodes, ways and relations 
