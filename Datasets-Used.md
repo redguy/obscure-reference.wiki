@@ -3,6 +3,7 @@
 * Source: [OSM Overpass](https://overpass-turbo.eu)
 * Format: `GeoJSON` and others
 * Realtime: No
+* Needs postprocessing to "expand" to include "areas near water"
 
 ```
 [out:json][timeout:25];
